@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>關於我 ‧ 個人自傳</title>
+    
+    <!-- 1. 必須引入：Tailwind CSS (這樣網頁樣式才抓得到) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- 2. 必須引入：Font Awesome 圖示庫 (這樣哆啦A夢跟書本的 Icon 才抓得到) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- 3. 自訂妳原有的哆啦A夢顏色變數 (如果有需要的話) -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'dora-blue': '#009FE3',
+                        'dora-yellow': '#FFD200',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-sky-50/60">
+
+    <!-- 這裡放剛剛幫妳寫的 <main id="autobiography-page"> ... </main> 程式碼 -->
+
+</body>
+</html>
+
+<!-- ================= 💙 哆啦A夢可愛風：個人自傳分頁 💛 ================= -->
+<main id="autobiography-page" class="py-12 bg-sky-50/60 font-sans text-gray-800">
+    <div class="max-w-6xl mx-auto px-4">
+        
+        <!-- 分頁大標題：滿滿的哆啦感 -->
+        <div class="text-center mb-16">
+            <div class="inline-block bg-white p-4 rounded-full shadow-lg border-4 border-dora-blue mb-4 transform hover:rotate-12 transition duration-300">
+                <i class="fa-solid fa-book-open text-4xl text-dora-blue"></i>
+            </div>
+            <h1 class="text-4xl font-extrabold text-gray-950 mb-2 tracking-wide">
+                關於我 <span class="text-dora-blue">‧</span> 個人自傳
+            </h1>
+            <p class="text-sky-600 font-bold text-sm tracking-widest uppercase">Autobiography · 中英雙語對照</p>
+            <!-- 哆啦A夢的紅項圈與黃鈴鐺意象線條 -->
+            <div class="flex items-center justify-center gap-1 mt-4">
+                <div class="w-16 h-1.5 bg-red-500 rounded-full"></div>
+                <div class="w-4 h-4 bg-dora-yellow rounded-full border-2 border-white shadow-sm animate-bounce"></div>
+                <div class="w-16 h-1.5 bg-red-500 rounded-full"></div>
+            </div>
+        </div>
+
+        <!-- 核心核心引言卡片 -->
+        <div class="bg-white rounded-3xl p-6 md:p-8 shadow-xl border-4 border-dashed border-sky-200 mb-12 text-center max-w-3xl mx-auto transform hover:scale-[1.01] transition duration-300">
+            <p class="text-gray-700 font-medium italic text-base md:text-lg leading-relaxed">
+                「找到自己喜愛的工作充實生活，能有效提升心靈的富足，這是我最重要的人生追求。」
+            </p>
+            <p class="text-sky-500 font-semibold text-sm mt-2">
+                "Finding the work I love to enrich my life and enhance spiritual fulfillment is my ultimate pursuit."
+            </p>
+        </div>
+
+        <!-- 自傳四大章節：哆啦色彩交織 -->
+        <div class="space-y-12">
+
+            <!-- 第一章：家庭背景與個人特質（經典哆啦藍 💙） -->
+            <div class="bg-white rounded-3xl shadow-xl border-l-8 border-dora-blue overflow-hidden border-2 border-gray-100 hover:border-dora-blue transition-all duration-300">
+                <div class="p-6 md:p-8 grid grid-cols-1 lg:grid-cols-2 gap-8">
+                    <!-- 中文版 -->
+                    <div class="border-b lg:border-b-0 lg:border-r border-gray-100 pb-6 lg:pb-0 lg:pr-8">
+                        <div class="flex items-center space-x-3 mb-4 text-dora-blue">
+                            <i class="fa-solid fa-house-chimney text-2xl animate-pulse"></i>
+                            <h2 class="text-2xl font-black text-gray-900 tracking-wide">一、家庭背景與人際特質</h2>
+                        </div>
+                        <p class="text-gray-600 leading-relaxed text-justify text-sm md:text-base font-medium">
+                            我與母親共同生活，家庭氛圍輕鬆和諧。母親從小便鼓勵我追求自己熱愛的事物與工作，這也讓我在探索未來的路上充滿自信與勇氣。我個性開朗樂觀，富有幽默感，處事認真且謹慎。平時，我熱愛旅行、唱歌和閱讀，特別喜愛研究《易經》以及探索宇宙中的抽象力量，如吸引力法則與水晶的靈動等。朋友們形容我是個具有責任感的人，處事謹慎周到，雖然偶爾心急，但這正反映了我積極完成目標的態度。
+                        </p>
+                    </div>
+                    <!-- 英文版 -->
+                    <div class="lg:pl-4 bg-sky-50/30 p-4 rounded-2xl">
+                        <div class="flex items-center space-x-3 mb-4 text-sky-500/80">
+                            <i class="fa-solid fa-globe text-xl"></i>
+                            <h2 class="text-xl font-extrabold tracking-wide">1. Family Background & Personality</h2>
+                        </div>
+                        <p class="text-gray-500 leading-relaxed text-justify text-sm">
+                            Living with my mother in a relaxed and harmonious environment, I have been encouraged since childhood to pursue my passions. This upbringing instilled in me confidence and courage to explore my future. Characterized as cheerful, optimistic, and humorous, I approach my responsibilities with seriousness and caution. In my leisure time, I enjoy traveling, singing, and reading, with a unique fascination for studying the <i>I Ching</i> and exploring metaphysical forces like the Law of Attraction and crystal energies. Friends describe me as a deeply responsible and thoughtful individual; though occasionally anxious, it simply reflects my driving passion for swift goal achievement.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 第二章：求學歷程與學術專長（百寶袋亮黃 💛） -->
+            <div class="bg-white rounded-3xl shadow-xl border-l-8 border-dora-yellow overflow-hidden border-2 border-gray-100 hover:border-dora-yellow transition-all duration-300">
+                <div class="p-6 md:p-8 grid grid-cols-1 lg:grid-cols-2 gap-8">
+                    <!-- 中文版 -->
+                    <div class="border-b lg:border-b-0 lg:border-r border-gray-100 pb-6 lg:pb-0 lg:pr-8">
+                        <div class="flex items-center space-x-3 mb-4 text-amber-500">
+                            <i class="fa-solid fa-graduation-cap text-2xl"></i>
+                            <h2 class="text-2xl font-black text-gray-900 tracking-wide">二、求學歷程與學術專長</h2>
+                        </div>
+                        <p class="text-gray-600 leading-relaxed text-justify text-sm md:text-base font-medium">
+                            目前就讀於元智大學資訊工程學系。我對資訊領域的興趣始於國中恩師的啟發，在選修程式語言入門課程後，便對電腦科學產生濃厚興趣。高中期間，我選修了更多資訊課程並完成一篇榮獲優等獎的小論文。大學正式進入資工系後，我深入學習程式設計與人工智慧等領域。我曾取得微積分 100 分、程式設計 99 分、離散數學 97 分的佳績。在線性代數課程中，我更利用 C++ 語言結合 OpenCV 實作圖像矩陣轉換與變形，成功實現並模擬腦部 CT 掃描技術。此外，我也自學 C#、取得四枚 GCP 技術徽章，並於 CPE 大學程式能力檢定達到進階級別。
+                        </p>
+                    </div>
+                    <!-- 英文版 -->
+                    <div class="lg:pl-4 bg-amber-50/20 p-4 rounded-2xl">
+                        <div class="flex items-center space-x-3 mb-4 text-amber-600/80">
+                            <i class="fa-solid fa-globe text-xl"></i>
+                            <h2 class="text-xl font-extrabold tracking-wide">2. Academic Journey & Expertise</h2>
+                        </div>
+                        <p class="text-gray-500 leading-relaxed text-justify text-sm">
+                            I am currently majoring in Computer Science and Engineering at Yuan Ze University. My passion for CS was ignited by a mentor in junior high school who introduced me to basic programming. In high school, I completed an award-winning research paper in information technology. Throughout my university years, I achieved exceptional grades, including 100 in Calculus, 99 in Computer Programming, and 97 in Discrete Mathematics. For a Linear Algebra project, I utilized C++ with OpenCV to implement image matrix transformations to simulate brain CT scanning. Furthermore, I self-taught C#, earned four Google Cloud Platform (GCP) badges, and achieved the "Advanced" level in the Collegiate Programming Examination (CPE).
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 第三章：團隊合作與工讀經驗（任意門粉紅 💖） -->
+            <div class="bg-white rounded-3xl shadow-xl border-l-8 border-pink-400 overflow-hidden border-2 border-gray-100 hover:border-pink-400 transition-all duration-300">
+                <div class="p-6 md:p-8 grid grid-cols-1 lg:grid-cols-2 gap-8">
+                    <!-- 中文版 -->
+                    <div class="border-b lg:border-b-0 lg:border-r border-gray-100 pb-6 lg:pb-0 lg:pr-8">
+                        <div class="flex items-center space-x-3 mb-4 text-pink-500">
+                            <i class="fa-solid fa-briefcase text-2xl"></i>
+                            <h2 class="text-2xl font-black text-gray-900 tracking-wide">三、團隊合作與工讀經驗</h2>
+                        </div>
+                        <p class="text-gray-600 leading-relaxed text-justify text-sm md:text-base font-medium">
+                            在團隊中，我常扮演核心協助者與引導者的角色，善於有效協調組員合作，並在關鍵時刻提出建設性建議，曾於寒假科學營中負責設計手工遊戲啟發孩童邏輯思考。此外，我擁有兩段跨領域的工讀經歷：在台中林酒店擔任宴會服務生時，負責高標準的餐飲接待與場地佈置，主管盛讚我學習力強、做事俐落，並讓我深刻理解「細節決定口碑」的道理；在品業食品擔任真空包裝人員時，處理食品包裝與修整肉品，被主管評價為手腳麻利且能迅速上手各項額外任務。這些實務經驗培養了我極強的適應力與認真負責的態度。
+                        </p>
+                    </div>
+                    <!-- 英文版 -->
+                    <div class="lg:pl-4 bg-pink-50/30 p-4 rounded-2xl">
+                        <div class="flex items-center space-x-3 mb-4 text-pink-600/80">
+                            <i class="fa-solid fa-globe text-xl"></i>
+                            <h2 class="text-xl font-extrabold tracking-wide">3. Teamwork & Work Experience</h2>
+                        </div>
+                        <p class="text-gray-500 leading-relaxed text-justify text-sm">
+                            In team settings, I thrive as a coordinator and facilitator who excels at streamlining collaboration and offering constructive advice under critical moments. For instance, I designed logic-inspiring games for children in a winter science camp. My diverse part-time experiences further shaped my professionalism. As a banquet server at The Lin Hotel, I managed high-standard event hospitality, earning praise from managers for my rapid learning curve and efficiency, which taught me that "details define reputation." At Pin-Ye Food Co., as a vacuum packaging operator, I handled precision meat preparation, where supervisors commended my dexterity and swift execution of extra tasks.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 第四章：未來展望與目標（元氣大雄綠 💚） -->
+            <div class="bg-white rounded-3xl shadow-xl border-l-8 border-green-400 overflow-hidden border-2 border-gray-100 hover:border-green-400 transition-all duration-300">
+                <div class="p-6 md:p-8 grid grid-cols-1 lg:grid-cols-2 gap-8">
+                    <!-- 中文版 -->
+                    <div class="border-b lg:border-b-0 lg:border-r border-gray-100 pb-6 lg:pb-0 lg:pr-8">
+                        <div class="flex items-center space-x-3 mb-4 text-green-500">
+                            <i class="fa-solid fa-bullseye text-2xl"></i>
+                            <h2 class="text-2xl font-black text-gray-900 tracking-wide">四、未來展望與目標規劃</h2>
+                        </div>
+                        <p class="text-gray-600 leading-relaxed text-justify text-sm md:text-base font-medium">
+                            我擁有強烈的目標導向與自律能力。為了能在國際化的資訊舞台上順利溝通，我目前正修習中階英語、科技英文與日文，並計劃於 2025 年年初報考托福（TOEFL），同時積極衝刺多益（TOEIC）金色證書。在專業技術的深化上，我規劃在 2025 年上半年考取 AWS AI 相關專業認證，將雲端運算與人工智慧的核心技術緊密結合。我將秉持積極進取、追求卓越的決心，不斷跨越未知領域，期待在未來的科技職涯中創造更大的社會價值與成就。
+                        </p>
+                    </div>
+                    <!-- 英文版 -->
+                    <div class="lg:pl-4 bg-green-50/20 p-4 rounded-2xl">
+                        <div class="flex items-center space-x-3 mb-4 text-green-600/80">
+                            <i class="fa-solid fa-globe text-xl"></i>
+                            <h2 class="text-xl font-extrabold tracking-wide">4. Future Horizons & Career Goals</h2>
+                        </div>
+                        <p class="text-gray-500 leading-relaxed text-justify text-sm">
+                            Driven by strong goal-orientation and rigorous self-discipline, I constantly strive for excellence. To enhance my global communication skills within the tech industry, I am expanding my linguistic abilities through technical English and Japanese courses. I am actively preparing to take the TOEFL exam in early 2025 and aiming for a TOEIC Golden Certificate. In terms of technical progression, I plan to obtain the AWS Certified AI certification in the first half of 2025 to integrate cloud computing with artificial intelligence technologies. Embracing an elite mindset, I look forward to stepping out of comfort zones and making meaningful contributions to the tech world.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ======================================================= -->
+            <!-- 🚪 新增：返回主頁按鈕 (Back to Home) -->
+            <!-- ======================================================= -->
+            <div class="pt-8 text-center">
+                <a href="index.html" class="inline-flex items-center justify-center gap-3 bg-gradient-to-r from-pink-400 to-pink-500 text-white font-black text-xl py-4 px-10 rounded-full shadow-lg hover:shadow-pink-300/50 hover:scale-105 active:scale-95 transition-all duration-300 tracking-wider group">
+                    <!-- 門打開的可愛 Icon 效果 -->
+                    <i class="fa-solid fa-door-open text-2xl text-dora-yellow group-hover:animate-pulse"></i>
+                    <span>穿過任意門回到主頁</span>
+                    <i class="fa-solid fa-house-chimney text-lg opacity-80"></i>
+                </a>
+                
+                <!-- 底部裝飾小文字 -->
+                <p class="text-sky-400/70 text-xs font-bold mt-4 tracking-widest">
+                    - BACK TO HOME -
+                </p>
+            </div>
+
+        </div> <!-- 這裡對應原本的 space-y-12 結尾 -->
+    </div> <!-- 這裡對應原本的 max-w-6xl 結尾 -->
+</main>

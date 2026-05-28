@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vivienne's Dora World ✨</title>
+    <!-- 引入 Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 引入 FontAwesome 圖示 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* 哆啦藍與特色動畫 */
+        .bg-dora-blue { background-color: #00A0E9; }
+        .text-dora-blue { color: #00A0E9; }
+        .bg-dora-yellow { background-color: #FFF100; }
+        .bg-dora-door { background-color: #FF79BC; } /* 任意門粉紅 */
+        
+        /* 鈴鐺搖擺動畫 */
+        @keyframes sway {
+            0%, 100% { transform: rotate(0deg); }
+            50% { transform: rotate(15deg); }
+        }
+        .bell-hover:hover .fa-bell {
+            animation: sway 0.5s infinite ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 font-sans text-gray-800">
+
+    <!-- 1. 導覽列 -->
+    <nav class="bg-dora-blue text-white p-4 sticky top-0 z-50 shadow-md">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-2 text-xl font-bold bell-hover cursor-pointer">
+                <i class="fa-solid fa-bell text-dora-yellow text-2xl"></i>
+                <span>Vivienne.T</span>
+            </div>
+            <div class="hidden md:flex space-x-6 font-medium">
+                <a href="#about" class="hover:text-dora-yellow transition">關於我</a>
+                <a href="#experience" class="hover:text-dora-yellow transition">經驗時光機</a>
+                <a href="#course-map" class="hover:text-dora-yellow transition">百寶袋技能</a>
+                <a href="#anywhere-door" class="bg-dora-yellow text-gray-900 px-3 py-1 rounded-full font-bold hover:bg-white transition">🚪 任意門</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. Hero 主視覺 -->
+<!-- 2. Hero 主視覺（四按鈕升級版） -->
+    <header class="bg-gradient-to-b from-sky-400 to-white py-20 text-center px-4">
+        <div class="max-w-3xl mx-auto">
+            <div class="inline-block bg-white p-2 rounded-full shadow-lg mb-6 animate-bounce">
+                <!-- 這裡未來可以放妳的可愛頭像 -->
+                <div class="w-32 h-32 rounded-full bg-dora-blue flex items-center justify-center text-white text-4xl font-bold">V</div>
+            </div>
+            <h1 class="text-4xl md:text-5xl font-extrabold text-gray-900 mb-4">嗨！我是 滕以璿 Vivienne 💫</h1>
+            <p class="text-lg text-gray-700 mb-8">YZU | 1113516 | 4A </p>
+            
+            <!-- ================= 🚀 新增：四功能核心按鈕組 ================= -->
+            <div class="flex flex-wrap justify-center gap-4 max-w-xl mx-auto">
+                
+                <!-- Github 按鈕 (哆啦藍風格) -->
+                <a href="https://github.com/你的帳號" target="_blank" 
+                   class="flex items-center space-x-2 bg-dora-blue text-white px-5 py-3 rounded-full text-base font-bold shadow-md hover:bg-sky-600 transition duration-200 transform hover:-translate-y-0.5">
+                    <i class="fa-brands fa-github text-xl"></i>
+                    <span>GitHub</span>
+                </a>
+
+                <!-- Instagram 按鈕 (粉紅任意門風格) -->
+                <a href="https://instagram.com/你的帳號" target="_blank" 
+                   class="flex items-center space-x-2 bg-dora-door text-white px-5 py-3 rounded-full text-base font-bold shadow-md hover:bg-pink-600 transition duration-200 transform hover:-translate-y-0.5">
+                    <i class="fa-brands fa-instagram text-xl"></i>
+                    <span>Instagram</span>
+                </a>
+
+                <!-- Email 按鈕 (黃色鈴鐺風格) -->
+                <a href="mailto:tengvivian2004@gmail.com" 
+                   class="flex items-center space-x-2 bg-dora-yellow text-gray-900 px-5 py-3 rounded-full text-base font-bold shadow-md hover:bg-yellow-400 transition duration-200 transform hover:-translate-y-0.5">
+                    <i class="fa-solid fa-envelope text-xl"></i>
+                    <span>Email</span>
+                </a>
+
+                <!-- Phone 按鈕 (質感深灰色) -->
+                <a href="tel:0909738782" 
+                   class="flex items-center space-x-2 bg-slate-800 text-white px-5 py-3 rounded-full text-base font-bold shadow-md hover:bg-slate-700 transition duration-200 transform hover:-translate-y-0.5">
+                    <i class="fa-solid fa-phone text-xl"></i>
+                    <span>Phone</span>
+                </a>
+
+            </div>
+            <!-- ========================================================== -->
+        </div>
+    </header>
+
+    <!-- 3. 關於我 & 技能區簡述 -->
+    <section id="about" class="py-16 container mx-auto px-4 max-w-4xl">
+        <div class="bg-white rounded-3xl p-8 shadow-xl border-4 border-dora-blue grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div>
+                <h3 class="text-2xl font-bold text-dora-blue mb-4"><i class="fa-solid fa-book-open mr-2"></i>大雄的筆記本</h3>
+                <p class="leading-relaxed text-gray-600">
+                    我就讀元智大學資工系，熱愛資訊領域。我擅長 Java 與 C++ 開發，我具備紮實的數學邏輯與軟體系統實作能力，專注於網頁設計與人工智慧應用，擁有獨立解決技術問題的核心實力。
+                </p>
+            </div>
+            <div class="bg-amber-50 p-6 rounded-2xl border-2 border-dashed border-amber-300">
+                <h3 class="text-xl font-bold text-amber-600 mb-3">🍞 記憶吐司：核心技能</h3>
+                <ul class="space-y-2 text-gray-700">
+                    <li><i class="fa-solid fa-check text-green-500 mr-2"></i>Java & APIM 實作開發</li>
+                    <li><i class="fa-solid fa-check text-green-500 mr-2"></i>C++ & OpenCV 影像矩陣轉換</li>
+                    <li><i class="fa-solid fa-check text-green-500 mr-2"></i>GCP 雲端架構基礎 (4 Badges)</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="personality-traits" class="py-16 bg-sky-50 px-4">
+        <div class="max-w-5xl mx-auto">
+            
+            <div class="text-center mb-12">
+                <div class="inline-block bg-white p-3 rounded-full shadow-md mb-3 animate-pulse">
+                    <i class="fa-solid fa-wand-magic-sparkles text-4xl text-dora-blue"></i>
+                </div>
+                <h2 class="text-3xl font-extrabold text-gray-950 mb-2">Vivienne 的秘密道具館 ✨</h2>
+                <p class="text-gray-600">結合自律、熱忱與協作的核心人格特質</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                
+                <div class="bg-white rounded-3xl p-6 shadow-xl border-4 border-sky-300 transform hover:scale-102 transition duration-300">
+                    <div class="flex items-center space-x-4 mb-4">
+                        <div class="w-14 h-14 bg-sky-100 rounded-2xl flex items-center justify-center text-dora-blue text-3xl shadow-inner">
+                            <i class="fa-solid fa-rocket"></i>
+                        </div>
+                        <div>
+                            <span class="text-xs font-bold text-sky-400 tracking-wider">道具：竹蜻蜓</span>
+                            <h3 class="text-xl font-extrabold text-gray-900">積極進取 ‧ 持續精進</h3>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        對專業知識懷抱極大熱忱。在學業與技術精進上秉持不斷進步的態度，曾自發完成進階 Google Cloud Platform (GCP) 課程並奪下四枚徽章，充分展現追求卓越的決心。
+                    </p>
+                </div>
+
+                <div class="bg-white rounded-3xl p-6 shadow-xl border-4 border-dora-yellow transform hover:scale-102 transition duration-300">
+                    <div class="flex items-center space-x-4 mb-4">
+                        <div class="w-14 h-14 bg-yellow-50 rounded-2xl flex items-center justify-center text-dora-yellow text-3xl shadow-inner">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </div>
+                        <div>
+                            <span class="text-xs font-bold text-amber-500 tracking-wider">道具：放大鏡</span>
+                            <h3 class="text-xl font-extrabold text-gray-900">認真負責 ‧ 精益求精</h3>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        擁有高度責任感與細心特質，深信「細節決定服務品質」。在工讀實務中手腳麻利、適應力極強，不僅完美勝任本職工作，對額外任務更能快速上手並順利完成。
+                    </p>
+                </div>
+
+                <div class="bg-white rounded-3xl p-6 shadow-xl border-4 border-pink-400 transform hover:scale-102 transition duration-300">
+                    <div class="flex items-center space-x-4 mb-4">
+                        <div class="w-14 h-14 bg-pink-50 rounded-2xl flex items-center justify-center text-pink-500 text-3xl shadow-inner">
+                            <i class="fa-solid fa-compass"></i>
+                        </div>
+                        <div>
+                            <span class="text-xs font-bold text-pink-400 tracking-wider">道具：尋寶指南針</span>
+                            <h3 class="text-xl font-extrabold text-gray-900">強烈好奇 ‧ 探索精神</h3>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        對未來的挑戰充滿信心，面對自己未曾接觸過的嶄新領域，總是能提起滿滿的興趣與熱情投入學習。無懼走出舒適圈，具備極強的跨領域吸收與自學潛力。
+                    </p>
+                </div>
+
+                <div class="bg-white rounded-3xl p-6 shadow-xl border-4 border-green-400 transform hover:scale-102 transition duration-300">
+                    <div class="flex items-center space-x-4 mb-4">
+                        <div class="w-14 h-14 bg-green-50 rounded-2xl flex items-center justify-center text-green-500 text-3xl shadow-inner">
+                            <i class="fa-solid fa-user-group"></i>
+                        </div>
+                        <div>
+                            <span class="text-xs font-bold text-green-400 tracking-wider">道具：友好徽章</span>
+                            <h3 class="text-xl font-extrabold text-gray-900">樂觀幽默 ‧ 團隊協作</h3>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        個性開朗樂觀、富有幽默感。在團隊中是不可或缺的卓越協助者，善於協調組員合作並在關鍵時刻提出建設性建議。同時具備清晰的目標導向與強大的自我管理自律。
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="py-20 container mx-auto px-4 max-w-5xl">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl font-extrabold text-gray-900 mb-4">經驗時光機 <span class="text-dora-blue">Experience</span></h2>
+            <p class="text-gray-600 max-w-2xl mx-auto text-lg">在企業級軟體開發與金融應用系統的淬鍊中，從理論走向實務，累積紮實的後端開發實戰力。</p>
+        </div>
+
+        <div class="relative border-l-4 border-dashed border-sky-200 ml-4 md:ml-32">
+            
+            <div class="mb-12 relative pl-8 md:pl-12">
+                <div class="absolute -left-[14px] top-1.5 w-6 h-6 bg-dora-yellow rounded-full border-4 border-white shadow flex items-center justify-center">
+                    <div class="w-2 h-2 bg-dora-blue rounded-full"></div>
+                </div>
+
+                <div class="md:absolute md:-left-40 md:top-1 text-gray-500 font-bold text-lg mb-2 md:mb-0">
+                    2025.01 - 2025.12
+                </div>
+
+                <div class="bg-white rounded-3xl p-6 md:p-8 shadow-xl border-2 border-gray-100 hover:border-dora-blue transition-all duration-300 transform hover:-translate-y-1">
+                    <div class="flex flex-col md:flex-row md:items-center justify-between mb-4 gap-2">
+                        <div>
+                            <h3 class="text-2xl font-bold text-gray-950">Java 後端研發實習生</h3>
+                            <p class="text-gray-500 font-medium mt-1">SYSTEX 精誠資訊 · 金融應用系統研發處</p>
+                        </div>
+                        <span class="inline-flex items-center self-start md:self-center px-4 py-1.5 rounded-full text-sm font-bold bg-sky-50 text-dora-blue border border-sky-100">
+                            一年專業實習
+                        </span>
+                    </div>
+
+                    <div class="flex flex-wrap gap-2 mb-6">
+                        <span class="px-3 py-1 bg-gray-100 text-gray-700 text-sm font-semibold rounded-lg">Java 17</span>
+                        <span class="px-3 py-1 bg-gray-100 text-gray-700 text-sm font-semibold rounded-lg">Spring Boot 3</span>
+                        <span class="px-3 py-1 bg-gray-100 text-gray-700 text-sm font-semibold rounded-lg">Spring Security & JWT</span>
+                        <span class="px-3 py-1 bg-gray-100 text-gray-700 text-sm font-semibold rounded-lg">Spring Data JPA</span>
+                        <span class="px-3 py-1 bg-gray-100 text-gray-700 text-sm font-semibold rounded-lg">MariaDB</span>
+                        <span class="px-3 py-1 bg-gray-100 text-gray-700 text-sm font-semibold rounded-lg">Maven & Git</span>
+                        <span class="px-3 py-1 bg-gray-100 text-gray-700 text-sm font-semibold rounded-lg">Thymeleaf</span>
+                    </div>
+
+                    <div class="space-y-4 text-gray-600 text-left">
+                        <div class="flex items-start gap-3">
+                            <div class="mt-1.5 w-2 h-2 rounded-full bg-dora-blue shrink-0"></div>
+                            <p>
+                                <strong class="text-gray-900 block mb-1">金融系統生產環境 API 開發與維護</strong>
+                                負責開發與優化核心金融系統相關 API，包含密碼/代號變更、手機門號綁定、基金入扣款變更交易、證券帳號與餘額查詢等模組。深入落實資安防護，運用加密模組與雜湊演算法確保資料傳輸與儲存安全。
+                            </p>
+                        </div>
+                        
+                        <div class="flex items-start gap-3">
+                            <div class="mt-1.5 w-2 h-2 rounded-full bg-dora-blue shrink-0"></div>
+                            <p>
+                                <strong class="text-gray-900 block mb-1">前後端整合與功能獨立實作</strong>
+                                於培訓期間獨立規劃並完成「圖書商店管理後台應用系統」，完整實作基於 JWT Token 的身分驗證、角色權限分級管理（Admin、Manager、Employee），並在後期導入 Thymeleaf 進行網頁端畫面與後端服務的資料整合。
+                            </p>
+                        </div>
+
+                        <div class="flex items-start gap-3">
+                            <div class="mt-1.5 w-2 h-2 rounded-full bg-dora-blue shrink-0"></div>
+                            <p>
+                                <strong class="text-gray-900 block mb-1">系統測試與跨團隊敏捷協作</strong>
+                                參與企業軟體開發完整流程（SOP），撰寫詳盡的系統測試報告書。主動與客戶端、QA 以及前端工程師（RD）保持密切溝通，針對 API Response 變更進行同步調整，並修復複測階段的異常錯誤（Bugs），有效提升系統穩定度。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="course-map" class="py-16 bg-sky-50 px-4">
+        <div class="max-w-6xl mx-auto">
+            
+            <div class="text-center mb-12">
+                <div class="inline-block bg-white p-3 rounded-full shadow-md mb-3">
+                    <i class="fa-solid fa-map-location-dot text-4xl text-dora-blue"></i>
+                </div>
+                <h2 class="text-3xl font-extrabold text-gray-950 mb-2">百寶袋技能地圖 🗺️</h2>
+                <p class="text-gray-600">依據學術領域分類的專業專長與核心技能</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <div class="bg-white rounded-2xl p-6 shadow-md border-2 border-sky-200 hover:shadow-xl transition">
+                    <h3 class="text-lg font-bold text-dora-blue mb-3 border-b-2 border-sky-100 pb-2">
+                        <i class="fa-solid fa-code mr-1"></i> 一、程式語言
+                    </h3>
+                    <ul class="space-y-2 text-gray-700 text-sm">
+                        <li class="flex items-center"><i class="fa-solid fa-bell text-dora-yellow mr-2 text-xs"></i> C++實作</li>
+                        <li class="flex items-center"><i class="fa-solid fa-bell text-dora-yellow mr-2 text-xs"></i> 程式設計 (C++)</li>
+                        <li class="flex items-center"><i class="fa-solid fa-bell text-dora-yellow mr-2 text-xs"></i> Java 概論</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 shadow-md border-2 border-sky-200 hover:shadow-xl transition">
+                    <h3 class="text-lg font-bold text-dora-blue mb-3 border-b-2 border-sky-100 pb-2">
+                        <i class="fa-solid fa-cubes mr-1"></i> 二、軟體系統
+                    </h3>
+                    <ul class="space-y-2 text-gray-700 text-sm">
+                        <li class="flex items-center"><i class="fa-solid fa-bell text-dora-yellow mr-2 text-xs"></i> 資訊概論</li>
+                        <li class="flex items-center"><i class="fa-solid fa-bell text-dora-yellow mr-2 text-xs"></i> 管理資訊系統</li>
+                        <li class="flex items-center"><i class="fa-solid fa-bell text-dora-yellow mr-2 text-xs"></i> 資料結構</li>
+                        <li class="flex items-center"><i class="fa-solid fa-bell text-dora-yellow mr-2 text-xs"></i> Web 程式設計</li>
+                        <li class="flex items-center"><i class="fa-solid fa-bell text-dora-yellow mr-2 text-xs"></i> 雲端運算與服務</li>
+                        <li class="flex items-center"><i class="fa-solid fa-bell text-dora-yellow mr-2 text-xs"></i> 微型應用程式實務</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 shadow-md border-2 border-sky-200 hover:shadow-xl transition">
+                    <h3 class="text-lg font-bold text-dora-blue mb-3 border-b-2 border-sky-100 pb-2">
+                        <i class="fa-solid fa-microchip mr-1"></i> 三、計算機系統
+                    </h3>
+                    <ul class="space-y-2 text-gray-700 text-sm">
+                        <li class="flex items-center"><i class="fa-solid fa-bell text-dora-yellow mr-2 text-xs"></i> 電子電路學</li>
+                        <li class="flex items-center"><i class="fa-solid fa-bell text-dora-yellow mr-2 text-xs"></i> 電子電路實驗</li>
+                        <li class="flex items-center"><i class="fa-solid fa-bell text-dora-yellow mr-2 text-xs"></i> 數位系統設計</li>
+                        <li class="flex items-center"><i class="fa-solid fa-bell text-dora-yellow mr-2 text-xs"></i> 數位系統設計實驗</li>
+                        <li class="flex items-center"><i class="fa-solid fa-bell text-dora-yellow mr-2 text-xs"></i> 作業系統概論</li>
+                        <li class="flex items-center"><i class="fa-solid fa-bell text-dora-yellow mr-2 text-xs"></i> 組合語言與計算機概論</li>
+                        <li class="flex items-center"><i class="fa-solid fa-bell text-dora-yellow mr-2 text-xs"></i> 超大型積體電路導論</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 shadow-md border-2 border-sky-200 hover:shadow-xl transition">
+                    <h3 class="text-lg font-bold text-dora-blue mb-3 border-b-2 border-sky-100 pb-2">
+                        <i class="fa-solid fa-network-wired mr-1"></i> 四、網路系統
+                    </h3>
+                    <ul class="space-y-2 text-gray-700 text-sm">
+                        <li class="flex items-center"><i class="fa-solid fa-bell text-dora-yellow mr-2 text-xs"></i> 資料通訊概論</li>
+                        <li class="flex items-center"><i class="fa-solid fa-bell text-dora-yellow mr-2 text-xs"></i> 電腦與網路安全導論</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 shadow-md border-2 border-sky-200 hover:shadow-xl transition">
+                    <h3 class="text-lg font-bold text-dora-blue mb-3 border-b-2 border-sky-100 pb-2">
+                        <i class="fa-solid fa-icons mr-1"></i> 五、多媒體系統
+                    </h3>
+                    <ul class="space-y-2 text-gray-700 text-sm">
+                        <li class="flex items-center"><i class="fa-solid fa-bell text-dora-yellow mr-2 text-xs"></i> 圖論</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 shadow-md border-2 border-sky-200 hover:shadow-xl transition">
+                    <h3 class="text-lg font-bold text-dora-blue mb-3 border-b-2 border-sky-100 pb-2">
+                        <i class="fa-solid fa-brain mr-1"></i> 六、人工智慧概論
+                    </h3>
+                    <ul class="space-y-2 text-gray-700 text-sm">
+                        <li class="flex items-center"><i class="fa-solid fa-bell text-dora-yellow mr-2 text-xs"></i> 智慧型科技應用 (Python)</li>
+                        <li class="flex items-center"><i class="fa-solid fa-bell text-dora-yellow mr-2 text-xs"></i> 智慧物聯網</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 shadow-md border-2 border-sky-200 hover:shadow-xl transition">
+                    <h3 class="text-lg font-bold text-dora-blue mb-3 border-b-2 border-sky-100 pb-2">
+                        <i class="fa-solid fa-calculator mr-1"></i> 七、數學邏輯能力
+                    </h3>
+                    <ul class="space-y-2 text-gray-700 text-sm">
+                        <li class="flex items-center"><i class="fa-solid fa-bell text-dora-yellow mr-2 text-xs"></i> 微積分</li>
+                        <li class="flex items-center"><i class="fa-solid fa-bell text-dora-yellow mr-2 text-xs"></i> 離散數學</li>
+                        <li class="flex items-center"><i class="fa-solid fa-bell text-dora-yellow mr-2 text-xs"></i> 線性代數 (OpenCV)</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 shadow-md border-2 border-sky-200 hover:shadow-xl transition">
+                    <h3 class="text-lg font-bold text-dora-blue mb-3 border-b-2 border-sky-100 pb-2">
+                        <i class="fa-solid fa-language mr-1"></i> 八、語言能力
+                    </h3>
+                    <ul class="space-y-2 text-gray-700 text-sm">
+                        <li class="flex items-center"><i class="fa-solid fa-bell text-dora-yellow mr-2 text-xs"></i> 中階英語</li>
+                        <li class="flex items-center"><i class="fa-solid fa-bell text-dora-yellow mr-2 text-xs"></i> 實用科技英文</li>
+                        <li class="flex items-center"><i class="fa-solid fa-bell text-dora-yellow mr-2 text-xs"></i> 實用英文寫作</li>
+                        <li class="flex items-center"><i class="fa-solid fa-bell text-dora-yellow mr-2 text-xs"></i> 日文</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <section id="anywhere-door" class="py-16 text-center px-4">
+        <div class="max-w-md mx-auto bg-white rounded-3xl p-8 shadow-2xl border-4 border-pink-400 transform hover:scale-105 transition duration-300">
+            <div class="text-pink-500 text-6xl mb-4">
+                <i class="fa-solid fa-door-open animate-bounce"></i>
+            </div>
+            <h2 class="text-3xl font-extrabold text-gray-950 mb-2">神秘的任意門</h2>
+            <p class="text-pink-600 font-semibold mb-6">探索程式碼背後的成長故事</p>
+            
+            <p class="text-gray-600 text-sm mb-6 leading-relaxed">
+                想深入了解我在資工領域的啟蒙關鍵、精益求精的求學歷程，以及在團隊協作與跨界工讀中淬鍊出的核心特質嗎？打開這扇任意門，一同見證我的成長自傳！
+            </p>
+            
+            <a href="autobiography.html" target="_blank" class="block bg-pink-500 text-white font-bold text-xl py-4 px-6 rounded-2xl shadow-lg hover:bg-pink-600 transition tracking-wider">
+                <i class="fa-solid fa-heart mr-2 text-white"></i> 打開任意門閱讀自傳
+            </a>
+        </div>
+    </section>
+
+    <!-- 任意門 & Footer 略过... -->
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 text-center py-8 text-sm">
+        <p>© 2026 Vivienne Teng. Powered by Doraemon's Magic & Code.</p>
+    </footer>
+
+</body>
+</html>
